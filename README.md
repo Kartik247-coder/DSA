@@ -145,6 +145,7 @@
 | [0027-remove-element](https://github.com/Kartik247-coder/DSA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Kartik247-coder/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Kartik247-coder/DSA/tree/master/0042-trapping-rain-water) |
+| [0051-n-queens](https://github.com/Kartik247-coder/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Kartik247-coder/DSA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Kartik247-coder/DSA/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/Kartik247-coder/DSA/tree/master/0064-minimum-path-sum) |
@@ -512,6 +513,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Kartik247-coder/DSA/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/Kartik247-coder/DSA/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/Kartik247-coder/DSA/tree/master/0113-path-sum-ii) |
 | [0494-target-sum](https://github.com/Kartik247-coder/DSA/tree/master/0494-target-sum) |
 ## Recursion
@@ -530,4 +532,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Kartik247-coder/DSA/tree/master/0022-generate-parentheses) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Kartik247-coder/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
