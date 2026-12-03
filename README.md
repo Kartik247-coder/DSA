@@ -55,6 +55,7 @@
 | [0072-edit-distance](https://github.com/Kartik247-coder/DSA/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Kartik247-coder/DSA/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/Kartik247-coder/DSA/tree/master/0115-distinct-subsequences) |
+| [0131-palindrome-partitioning](https://github.com/Kartik247-coder/DSA/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/Kartik247-coder/DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Kartik247-coder/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Kartik247-coder/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -233,6 +234,7 @@
 | [0064-minimum-path-sum](https://github.com/Kartik247-coder/DSA/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/Kartik247-coder/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Kartik247-coder/DSA/tree/master/0115-distinct-subsequences) |
+| [0131-palindrome-partitioning](https://github.com/Kartik247-coder/DSA/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Kartik247-coder/DSA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Kartik247-coder/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Kartik247-coder/DSA/tree/master/0416-partition-equal-subset-sum) |
@@ -542,6 +544,7 @@
 | [0022-generate-parentheses](https://github.com/Kartik247-coder/DSA/tree/master/0022-generate-parentheses) |
 | [0051-n-queens](https://github.com/Kartik247-coder/DSA/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/Kartik247-coder/DSA/tree/master/0113-path-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/Kartik247-coder/DSA/tree/master/0131-palindrome-partitioning) |
 | [0494-target-sum](https://github.com/Kartik247-coder/DSA/tree/master/0494-target-sum) |
 ## Recursion
 |  |
