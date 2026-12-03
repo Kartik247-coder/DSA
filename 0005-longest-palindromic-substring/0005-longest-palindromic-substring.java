@@ -1,38 +1,27 @@
 class Solution {
+    private static int expandFromCentre(String s,int left,int right){
+            while(left>=0 && right<s.length() && s.charAt(left)==s.charAt(right)){
+              left--;
+              right++;
+            }
+
+            return right-left-1;
+    }
     public String longestPalindrome(String s) {
-        int n=s.length();
+        if(s==null ||s.length()<1) return "";
+        int start=0;
+        int end=0;
 
-        int max=0;
-        int idx=0;
-
-        boolean[][] dp=new boolean[n][n];
-
-        for(int i=0;i<n;i++){
-            dp[i][i]=true;
-            max=1;
-            idx=i;
-        }
-
-        for(int i=0;i<n-1;i++){
-            if(s.charAt(i)==s.charAt(i+1)){
-                dp[i][i+1]=true;
-                max=2;
-                idx=i;
+        for(int i=0;i<s.length();i++){
+            int len1=expandFromCentre(s,i,i);
+            int len2=expandFromCentre(s,i,i+1);
+            int len=Math.max(len1,len2);
+            if(len>end-start){
+                start=i-(len-1)/2;
+                end=i+len/2;
             }
         }
 
-        for(int l=3;l<=n;l++){
-            for(int i=0;i<n-l+1;i++){
-                int j=i+l-1;
-                if(s.charAt(i)==s.charAt(j) && dp[i+1][j-1]){
-                    dp[i][j]=true;
-                    if((j-i+1)>max){
-                        max=j-i+1;
-                        idx=i;
-                    }
-                }
-            }
-        }
-        return s.substring(idx,idx+max);
+        return s.substring(start,end+1);      
     }
 }
