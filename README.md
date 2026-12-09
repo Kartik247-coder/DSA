@@ -214,6 +214,7 @@
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Kartik247-coder/DSA/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Kartik247-coder/DSA/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1672-richest-customer-wealth](https://github.com/Kartik247-coder/DSA/tree/master/1672-richest-customer-wealth) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Kartik247-coder/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1816-truncate-sentence](https://github.com/Kartik247-coder/DSA/tree/master/1816-truncate-sentence) |
 | [1854-maximum-population-year](https://github.com/Kartik247-coder/DSA/tree/master/1854-maximum-population-year) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Kartik247-coder/DSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
@@ -262,6 +263,7 @@
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Kartik247-coder/DSA/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Kartik247-coder/DSA/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Kartik247-coder/DSA/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Kartik247-coder/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Kartik247-coder/DSA/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Kartik247-coder/DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Sorting
