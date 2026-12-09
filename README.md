@@ -162,6 +162,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Kartik247-coder/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Kartik247-coder/DSA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Kartik247-coder/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Kartik247-coder/DSA/tree/master/0042-trapping-rain-water) |
@@ -271,6 +272,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Kartik247-coder/DSA/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Kartik247-coder/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Kartik247-coder/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kartik247-coder/DSA/tree/master/0075-sort-colors) |
@@ -429,6 +431,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Kartik247-coder/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/Kartik247-coder/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Kartik247-coder/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Kartik247-coder/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Kartik247-coder/DSA/tree/master/0042-trapping-rain-water) |
