@@ -2,6 +2,7 @@ class Solution {
     public int maxSatisfied(int[] arr, int[] g, int k) {
         int n=arr.length;
         int ans=0;
+        int temp=0;
         
 
         for(int t=0;t<n;t++){
@@ -11,22 +12,20 @@ class Solution {
         }
         int i=0;
 
-        while(i<n && g[i]!=1) i++;
-        
-        int max=ans;
-        while(i<n){
-           int temp =arr[i];
-           for(int j=i+1;j<i+k && j<n ;j++){
-            if(g[j]==1) temp+=arr[j];
-           }
-
-           max=Math.max(ans+temp,max);
-
-           i++;
-           
-           while(i<n && g[i]!=1) i++;
-
+        for(int t=0;t<k;t++){
+            if(g[t]==1){
+                temp+=arr[t];
+            }
         }
-        return max;
+
+        int max=temp;
+
+        for(int j=k;j<n;j++){
+            if(g[j-k]==1) temp-=arr[j-k];
+            if(g[j]==1) temp+=arr[j];
+            max=Math.max(temp,max);
+        }
+        
+        return ans+max;
     }
 }
