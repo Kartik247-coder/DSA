@@ -1,17 +1,16 @@
 class Solution {
     public int totalFruit(int[] arr) {
         int n=arr.length;
-        HashMap<Integer,Integer> map=new HashMap<>();
 
         int i=0,j=0;
-        int max=Integer.MIN_VALUE;
+        int ans=Integer.MIN_VALUE;
 
-        while(i<n && j<n){
+        Map<Integer,Integer> map=new HashMap<>();
+
+        while(j<n){
             int ele=arr[j];
-            if(map.containsKey(ele)){
-                map.put(ele,map.get(ele)+1);
-            }
-            else map.put(ele,1);
+
+            map.put(ele,map.getOrDefault(ele,0)+1);
 
             while(i<n && map.size()>2){
                 int freq=map.get(arr[i]);
@@ -19,11 +18,10 @@ class Solution {
                 else map.put(arr[i],freq-1);
                 i++;
             }
-            int leng=j-i+1;
 
-            max=Math.max(max,leng);
+            ans=Math.max(ans,j-i+1);
             j++;
         }
-        return max;
+        return ans;
     }
 }
